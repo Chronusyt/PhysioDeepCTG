@@ -1,0 +1,35 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Private data and generated artifacts
+data/
+datasets/
+BabyBeat_dataset/
+cache/
+output/
+outputs/
+results/
+code_snapshot/
+*.fetal
+*.xlsx
+*.xls
+*.csv
+*.ts
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.log
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.html

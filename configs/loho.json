@@ -1,0 +1,49 @@
+{
+  "data_root": null,
+  "hospitals": {
+    "H1": {
+      "metadata": "CTG-H1/processed/processed_metadata.xlsx",
+      "processed_dir": "CTG-H1/processed"
+    },
+    "H2": {
+      "metadata": "CTG-H2/processed/processed_metadata.xlsx",
+      "processed_dir": "CTG-H2/processed"
+    },
+    "H3": {
+      "metadata": "CTG-H3/processed/processed_metadata.xlsx",
+      "processed_dir": "CTG-H3/processed"
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "batch_size": 256,
+  "num_workers": 8,
+  "sequence_length": 4800,
+  "sampling_rate_hz": 4,
+  "threshold": 0.5,
+  "comparison": ">",
+  "pretrain_epochs": 1000,
+  "pretrain_patience": 50,
+  "pretrain_lr": 0.0001,
+  "epochs": 1000,
+  "patience": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "warmup_epochs": 5,
+  "baseline_loss_weight": 1.0,
+  "baseline_smoothness_weight": 0.05,
+  "evidence_smoothness_weight": 0.05,
+  "use_amp": false,
+  "base_channels": 32,
+  "final_channels": 128,
+  "dropout": 0.1,
+  "evidence_hidden": 64,
+  "evidence_temperature": 1.0,
+  "baseline_window": 31,
+  "deviation_window": 31,
+  "deviation_channels": 32,
+  "detach_baseline": true
+}
